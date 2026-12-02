@@ -1,0 +1,11 @@
+cd ~/SPARK-DATA-LAKEHOUSE
+
+./setup.sh
+
+make -f run.mk start
+
+./run.sh run
+
+make -f run.mk train
+
+make -f run.mk fusion
